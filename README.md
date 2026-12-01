@@ -12,6 +12,9 @@ Task Overflow is a personal productivity application built with Next.js and Type
 - **TypeScript** – Static typing and improved code reliability.
 - **React** – Component-based user interface.
 - **Tailwind CSS** – Utility-first styling.
+- **Day.js** – Date parsing, manipulation, and formatting.
+- **Next Themes** – Theme management for light and dark modes.
+- **Lucide React** – Icon library for the user interface.
 - **ESLint** – Code quality and consistency.
 
 ## Features
