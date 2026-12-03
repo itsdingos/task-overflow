@@ -21,9 +21,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`h-full ${geist.variable}`}
       suppressHydrationWarning
     >
-      <body className="min-h-full flex justify-center bg-background font-sans theme-colors">
+      <body className="min-h-full flex justify-center font-sans theme-colors">
         <ThemeProvider>
-          <div className="min-w-full rounded-4xl bg-surface flex justify-between items-center overflow-hidden shadow-2xl shadow-black theme-colors">
+          <div className="min-w-full bg-linear-to-t from-canvas to-surface flex justify-between items-center overflow-hidden theme-colors">
             <SideBar />
             {children}
           </div>

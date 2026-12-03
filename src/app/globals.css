@@ -1,79 +1,96 @@
 @import "tailwindcss";
 
 :root {
-  color-scheme: light;
+  /* Brand & Semantic Accents */
+  --brand-primary: #4F46E5;
+  --brand-hover: #4338CA;
+  --brand-subtle: #EEF2FF;
+  --status-done: #10B981;
+  --status-due: #F59E0B;
+  --status-overdue: #EF4444;
 
-  /* Brand */
-  --primary: #218653;
-  --secondary: #75B798;
+  /* Surfaces & Borders */
+  --bg-canvas: #FAFAF9;
+  --bg-sidebar: #F4F4F5;
+  --bg-surface: #FFFFFF;
+  --bg-hover: #F1F5F9;
+  --border-subtle: #E4E4E7;
 
-  /* Backgrounds */
-  --background: #F7FAF7;
-  --surface: #FFFFFF;
-  --surface-elevated: #EAF2EC;
-  --border: #DCE8DF;
-
-  /* Text */
-  --text-primary: #183D2C;
-  --text-secondary: #587263;
-  --text-muted: #8A9B90;
-
-  /* Semantic */
-  --success: #16865B;
-  --warning: #B7791F;
-  --error: #D64545;
-  --info: #356DE0;
+  /* Text Hierarchy */
+  --text-primary: #18181B;
+  --text-secondary: #52525B;
+  --text-muted: #A1A1AA;
+  --text-on-brand: #FFFFFF;
 }
 
 .dark {
-  color-scheme: dark;
+  /* Brand & Semantic Accents */
+  --brand-primary: #6366F1;
+  --brand-hover: #818CF8;
+  --brand-subtle: #1E1B4B;
+  --status-done: #34D399;
+  --status-due: #FBBF24;
+  --status-overdue: #F87171;
 
-  /* Brand */
-  --primary: #D6AE57;
-  --secondary: #A98A4B;
+  /* Surfaces & Borders */
+  --bg-canvas: #121316;
+  --bg-sidebar: #181A1F;
+  --bg-surface: #1E2028;
+  --bg-hover: #272A34;
+  --border-subtle: #2C303A;
 
-  /* Backgrounds */
-  --background: #151515;
-  --surface: #202020;
-  --surface-elevated: #2B2A27;
-  --border: #39352C;
-
-  /* Text */
-  --text-primary: #F4F0E5;
-  --text-secondary: #B8B2A3;
-  --text-muted: #827D71;
-
-  /* Semantic */
-  --success: #36C98F;
-  --warning: #F5B94C;
-  --error: #F07878;
-  --info: #65A8F5;
+  /* Text Hierarchy */
+  --text-primary: #F4F4F5;
+  --text-secondary: #A1A1AA;
+  --text-muted: #636675;
+  --text-on-brand: #FFFFFF;
 }
 
-@theme inline {
-  --color-primary: var(--primary);
-  --color-secondary: var(--secondary);
+@theme {
+  /* Brand & Status */
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-hover: var(--brand-hover);
+  --color-brand-subtle: var(--brand-subtle);
+  --color-status-done: var(--status-done);
+  --color-status-due: var(--status-due);
+  --color-status-overdue: var(--status-overdue);
 
-  --color-background: var(--background);
-  --color-surface: var(--surface);
-  --color-surface-elevated: var(--surface-elevated);
-  --color-border: var(--border);
+  /* Surfaces */
+  --color-canvas: var(--bg-canvas);
+  --color-sidebar: var(--bg-sidebar);
+  --color-surface: var(--bg-surface);
+  --color-surface-hover: var(--bg-hover);
 
-  --color-text-primary: var(--text-primary);
-  --color-text-secondary: var(--text-secondary);
-  --color-text-muted: var(--text-muted);
+  /* Borders */
+  --color-border-subtle: var(--border-subtle);
 
-  --color-success: var(--success);
-  --color-warning: var(--warning);
-  --color-error: var(--error);
-  --color-info: var(--info);
+  /* Text */
+  --color-ink-primary: var(--text-primary);
+  --color-ink-secondary: var(--text-secondary);
+  --color-ink-muted: var(--text-muted);
+  --color-ink-on-brand: var(--text-on-brand);
 
-  --font-sans: var(--font-geist);
+  --animate-half-spin: half-spin 500ms ease-out;
+
+  @keyframes half-spin {
+    from {
+      transform: rotate(0deg)
+    }
+
+    to {
+      transform: rotate(180deg)
+    }
+  }
 }
 
 @utility theme-colors {
-  @apply transition-colors duration-500 ease-in;
+  @apply transition-colors duration-300 ease-in;
 }
+
+.theme-toggle-icon {
+  transform: rotate(360deg);
+}
+
 .dark .theme-toggle-icon {
   transform: rotate(180deg);
 }

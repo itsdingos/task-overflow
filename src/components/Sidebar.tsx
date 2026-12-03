@@ -45,7 +45,7 @@ const SidebarItens = [
 
 function Sidebar() {
   return (
-    <aside className="min-h-full p-8 bg-surface-elevated border-r-2 border-r-border theme-colors flex flex-col">
+    <aside className="min-h-full p-8 bg-sidebar border-r-2 border-r-border-subtle theme-colors flex flex-col">
       <div className="text-2xl font-bold flex items-center justify-center mt-4 mx-4 mb-8 text-primary theme-colors">
         <FolderBookmark className="mr-4" size={48}/>
         Task Overflow
@@ -57,8 +57,6 @@ function Sidebar() {
           })
         }
       </div>
-      <hr className="w-full h-2 text-border my-10 theme-colors" />
-
       <ThemeToggle className="mt-auto self-end" />
     </aside>
   )
