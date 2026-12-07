@@ -2,6 +2,7 @@
 
 import dayjs, { Dayjs } from "dayjs";
 import { useState } from "react";
+import DashboardItem from "../components/StatCard";
 
 interface Task {
   id: number;
@@ -39,12 +40,15 @@ export default function Home() {
           Add Task
         </button>
       </div>
-      
-        {tasks.map(task => (
-          <div key={task.id}>
-            {task.name}
-          </div>
-        ))}
+      <div>
+        <h1 className="text-4xl font-bold my-10">Dashboard</h1>
+        <div className="flex justify-between gap-x-4">
+          <DashboardItem title="Due Today" value={2} backgroundColor="bg-status-due" textColor="text-primary"/>
+          <DashboardItem title="Overdue" value={4} backgroundColor="bg-status-overdue" textColor="text-primary"/>
+          <DashboardItem title="Total Tasks" value={12} backgroundColor="bg-surface" textColor="text-primary"/>
+          <DashboardItem title="Completion Rate" value="50%" backgroundColor="bg-surface" textColor="text-primary"/>
+        </div>
+      </div>
     </main>
   );
 }
