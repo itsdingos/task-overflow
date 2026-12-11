@@ -5,12 +5,12 @@
   --brand-primary: #4F46E5;
   --brand-hover: #4338CA;
   --brand-subtle: #EEF2FF;
-  --status-done: #10B981;
-  --status-due: #F59E0B;
-  --status-overdue: #EF4444;
+  --status-done: #34D399;
+  --status-due: #FBBF24;
+  --status-overdue: #F87171;
 
   /* Surfaces & Borders */
-  --bg-canvas: #FAFAF9;
+  --bg-canvas: #dadae2;
   --bg-sidebar: #F4F4F5;
   --bg-surface: #FFFFFF;
   --bg-hover: #F1F5F9;
@@ -28,9 +28,6 @@
   --brand-primary: #6366F1;
   --brand-hover: #818CF8;
   --brand-subtle: #1E1B4B;
-  --status-done: #34D399;
-  --status-due: #FBBF24;
-  --status-overdue: #F87171;
 
   /* Surfaces & Borders */
   --bg-canvas: #121316;
