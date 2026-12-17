@@ -1,18 +1,10 @@
 'use client';
 
-import dayjs, { Dayjs } from "dayjs";
+import dayjs from "dayjs";
 import { useState } from "react";
 import DashboardItem from "../components/StatCard";
 import Link from "next/link";
-
-interface Task {
-  id: number;
-  name: string;
-  description?: string;
-  dueDate?: Dayjs;
-  important: boolean;
-  completed: boolean;
-}
+import { Task } from "@/types/Tasks";
 
 export default function Home() {
   const [ tasks, setTasks ] = useState<Task[]>([
